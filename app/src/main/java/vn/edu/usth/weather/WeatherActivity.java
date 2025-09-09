@@ -15,18 +15,10 @@ public class WeatherActivity extends AppCompatActivity {
         setContentView(R.layout.activity_weather);
         Log.i(TAG, "=== APP CREATED ===");
 
-//        // Create a new Fragment to be placed in the activity
-//        ForecastFragment forecast = new ForecastFragment();
-//        // Add the fragment to the 'container' FrameLayout
-//        getSupportFragmentManager().beginTransaction().add(R.id.main, forecast).commit();
-
-        ForecastFragment topFragment = new ForecastFragment();
-        ForecastFragment bottomFragment = new ForecastFragment();
-
-        getSupportFragmentManager().beginTransaction()
-                .replace(R.id.fragment_top, topFragment)
-                .replace(R.id.fragment_bottom, bottomFragment)
-                .commit();
+        // Create a new Fragment to be placed in the activity
+        ForecastFragment forecast = new ForecastFragment();
+        // Add the fragment to the 'container' FrameLayout
+        getSupportFragmentManager().beginTransaction().add(R.id.fragment_container, forecast).commit();
 
     }
 

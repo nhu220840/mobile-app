@@ -1,5 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Action bar -->
+    <color name="usth_blue">#4758b3</color>
+
+    <!-- Panel tím nhạt -->
+    <color name="panel_bg">#e4e3f8</color>
+    <color name="panel_inner">#c8c2dc</color>
+
+    <!-- Text -->
+    <color name="text_primary">#020202</color>
+    <color name="text_secondary">#323236</color>
+
+    <!-- Icon/viền phụ -->
+    <color name="neutral_gray">#8b8b8e</color>
+
+    <!-- Hồng/đỏ của icon (ước lượng) -->
+    <color name="weather_pink">#ff2d6a</color>
 </resources>

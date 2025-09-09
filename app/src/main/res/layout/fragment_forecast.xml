@@ -1,20 +1,174 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".ForecastFragment">
 
-    <LinearLayout
+    <TextView
+        android:id="@+id/tv_header"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:gravity="left|center_vertical"
+        android:text="USTH Weather"
+        android:textColor="@android:color/white"
+        android:textSize="25sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="normal"
+        android:background="@color/usth_blue"
+        android:paddingTop="18dp"
+        android:paddingStart="20dp"/>
+
+    <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:layout_marginLeft="10dp"
-        android:layout_marginRight="10dp"
-        android:layout_marginTop="120dp"
-        android:layout_marginBottom="10dp"
+        android:padding="12dp">
 
-        android:background="#e4e3f8">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginTop="80dp"
+            android:background="@drawable/panel_background">
 
-    </LinearLayout>
+            <!-- Mỗi item: Day | Icon | Description | Temps -->
+            <!-- Bạn có thể copy block item này nhiều lần (Mon..Wed..), mình đặt sẵn 10 block mẫu -->
+
+            <!-- === Item 1 === -->
+            <LinearLayout
+                style="@style/ForecastRow"
+                android:background="@android:color/transparent">
+
+                <TextView
+                    style="@style/DayLabel"
+                    android:text="Mon" />
+
+                <ImageView
+                    style="@style/WeatherIcon"
+                    android:src="@drawable/partly_cloudy_day"
+                    app:tint="@color/weather_pink" />
+
+                <TextView style="@style/Desc"
+                    android:text="Partly Cloudy" />
+
+                <TextView style="@style/Temps"
+                    android:text="24C - 31C" />
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 2 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Tue" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/heavy_rain"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Showers"/>
+                <TextView style="@style/Temps" android:text="24C - 30C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 3 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Wed" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/storm"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Rain"/>
+                <TextView style="@style/Temps" android:text="22C - 23C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 4 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Thu" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/showers"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Scattered Showers"/>
+                <TextView style="@style/Temps" android:text="22C - 27C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 5 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Fri" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/partly_cloudy_day"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Mostly Cloudy"/>
+                <TextView style="@style/Temps" android:text="24C - 30C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 6 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Sat" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/storm"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Thunderstorms"/>
+                <TextView style="@style/Temps" android:text="25C - 28C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 7 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Sun" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/storm"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Thunderstorms"/>
+                <TextView style="@style/Temps" android:text="23C - 27C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 8 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Mon" />
+
+                <ImageView
+                    style="@style/WeatherIcon"
+                    android:layout_width="25dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/showers"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Scattered Thunderstorms"/>
+                <TextView style="@style/Temps" android:text="24C - 27C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 9 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Tue" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/heavy_rain"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Showers"/>
+                <TextView style="@style/Temps" android:text="24C - 26C"/>
+            </LinearLayout>
+
+            <View style="@style/Divider" />
+
+            <!-- === Item 10 === -->
+            <LinearLayout style="@style/ForecastRow">
+                <TextView style="@style/DayLabel" android:text="Wed" />
+                <ImageView style="@style/WeatherIcon"
+                    android:src="@drawable/storm"
+                    app:tint="@color/weather_pink" />
+                <TextView style="@style/Desc" android:text="Scattered Thunderstorms"/>
+                <TextView style="@style/Temps" android:text="23C - 27C"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
 </FrameLayout>
